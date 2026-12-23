@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.aux
+*.log
+*.out
+*.tex
+*.zip
+artifacts/reproduced_certificate.json

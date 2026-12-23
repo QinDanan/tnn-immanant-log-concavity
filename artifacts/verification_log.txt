@@ -1,0 +1,29 @@
+=== Borcea-Branden TNN Immanant Log-Concavity & Two-Matrix Real-Rootedness Verification ===
+[1/5] Exact rational check: Lemma 1 (m = 2..6)
+  m=2: PASS (4 trials, all T), min exact gap = 7.500000e-01
+  m=3: PASS (4 trials, all T), min exact gap = 2.500000e-01
+  m=4: PASS (4 trials, all T), min exact gap = 1.772222e+01
+  m=5: PASS (4 trials, all T), min exact gap = 2.696667e+02
+  m=6: PASS (2 trials, all T), min exact gap = 3.468858e+04
+[2/5] Exact rational check: Lemma 2 (Jacobi identity + domination) & Lemma 3 (Parseval + S_{U,V} >= 0)
+  n=3: PASS (3 trials, jacobi_id_checks=12), min L2 gap = 1.000000e+00, min exact S_{U,V} = 1.233333e+01
+  n=4: PASS (3 trials, jacobi_id_checks=48), min L2 gap = 4.166667e-01, min exact S_{U,V} = 4.462500e+01
+  n=5: PASS (3 trials, jacobi_id_checks=192), min L2 gap = 5.000000e-01, min exact S_{U,V} = 9.341250e+02
+  n=6: PASS (1 trials, jacobi_id_checks=0), min L2 gap = 5.000000e-01, min exact S_{U,V} = 2.306981e+04
+[3/5] Exact Sturm real-root & strict interlacing check: Theorem 1 (n = 1..6)
+  n=1: PASS (4 strictly TP pairs, exact Sturm count=1, strict interlacing verified)
+  n=2: PASS (4 strictly TP pairs, exact Sturm count=2, strict interlacing verified)
+  n=3: PASS (4 strictly TP pairs, exact Sturm count=3, strict interlacing verified)
+  n=4: PASS (4 strictly TP pairs, exact Sturm count=4, strict interlacing verified)
+  n=5: PASS (4 strictly TP pairs, exact Sturm count=5, strict interlacing verified)
+  n=6: PASS (2 strictly TP pairs, exact Sturm count=6, strict interlacing verified)
+[4/5] Exact rational check: Corollary 2 E_k(A)^2 >= E_{k-1}(A) E_{k+1}(A) (TP + singular boundary TNN)
+  n=2: PASS (5 strictly TP + 5 boundary TNN matrices)
+  n=3: PASS (5 strictly TP + 5 boundary TNN matrices)
+  n=4: PASS (5 strictly TP + 5 boundary TNN matrices)
+  n=5: PASS (5 strictly TP + 5 boundary TNN matrices)
+  n=6: PASS (2 strictly TP + 2 boundary TNN matrices)
+[5/5] Exact symbolic check: Proposition 1 (Structural Obstructions)
+  (a) n=4 bidiagonal expansion: PASS (3*c_1^2 - 8*c_0*c_2 contains exact negative monomial -8*a*c*d*f)
+  (b) n=3 TNN witness A_3: PASS (all minors >= 0, det(H) = 136, exact Hessian signature = (2, 2))
+ALL 5/5 EXACT RATIONAL, SYMBOLIC & STURM VERIFICATION CHECKS PASSED WITH ZERO ERRORS.

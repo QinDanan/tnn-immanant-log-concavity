@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this verification software or manuscript, please cite the paper under preferred-citation."
+type: software
+title: "Exact-Arithmetic Verification Suite for Real-Rootedness of Mixed Principal-Minor Polynomials and Immanant Log-Concavity for Totally Nonnegative Matrices"
+authors:
+  - family-names: "Cao"
+    given-names: "Sen"
+date-released: "2026-12-23"
+version: "1.0.1"
+license: "MIT"
+repository-code: "https://github.com/QinDanan/tnn-immanant-log-concavity"
+preferred-citation:
+  type: article
+  title: "Real-Rootedness of Mixed Principal-Minor Polynomials and Immanant Log-Concavity for Totally Nonnegative Matrices"
+  authors:
+    - family-names: "Cao"
+      given-names: "Sen"
+  doi: "10.5281/zenodo.25550394"
+  year: 2026
+  month: 12
+  license: "CC-BY-4.0"
+  keywords:
+    - "totally nonnegative matrices"
+    - "totally positive matrices"
+    - "immanants"
+    - "log-concavity"
+    - "real-rooted polynomials"
+    - "Lindstrom-Gessel-Viennot lemma"
+    - "Walsh-Hadamard transform"
+    - "Schur complements"

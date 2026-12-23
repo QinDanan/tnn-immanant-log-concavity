@@ -1,0 +1,178 @@
+{
+  "seed": 20261212,
+  "status": "PASS",
+  "non_principal_jacobi_2x2": {
+    "matrix": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "JAinvJ_12": "2",
+    "A_KcIc_over_detA": "2"
+  },
+  "lemma_1": {
+    "2": {
+      "trials": 4,
+      "min_exact_gap": "3/4"
+    },
+    "3": {
+      "trials": 4,
+      "min_exact_gap": "1/4"
+    },
+    "4": {
+      "trials": 4,
+      "min_exact_gap": "319/18"
+    },
+    "5": {
+      "trials": 4,
+      "min_exact_gap": "809/3"
+    },
+    "6": {
+      "trials": 2,
+      "min_exact_gap": "13320415/384"
+    }
+  },
+  "lemma_2_and_3": {
+    "3": {
+      "trials": 3,
+      "jacobi_id_checks": 12,
+      "min_lemma2_gap": "1",
+      "min_suv": "37/3"
+    },
+    "4": {
+      "trials": 3,
+      "jacobi_id_checks": 48,
+      "min_lemma2_gap": "5/12",
+      "min_suv": "357/8"
+    },
+    "5": {
+      "trials": 3,
+      "jacobi_id_checks": 192,
+      "min_lemma2_gap": "1/2",
+      "min_suv": "7473/8"
+    },
+    "6": {
+      "trials": 1,
+      "jacobi_id_checks": 0,
+      "min_lemma2_gap": "1/2",
+      "min_suv": "369117/16"
+    }
+  },
+  "theorem_1": {
+    "1": {
+      "trials": 4,
+      "sturm_distinct_negative_roots": 1,
+      "strict_interlacing": true
+    },
+    "2": {
+      "trials": 4,
+      "sturm_distinct_negative_roots": 2,
+      "strict_interlacing": true
+    },
+    "3": {
+      "trials": 4,
+      "sturm_distinct_negative_roots": 3,
+      "strict_interlacing": true
+    },
+    "4": {
+      "trials": 4,
+      "sturm_distinct_negative_roots": 4,
+      "strict_interlacing": true
+    },
+    "5": {
+      "trials": 4,
+      "sturm_distinct_negative_roots": 5,
+      "strict_interlacing": true
+    },
+    "6": {
+      "trials": 2,
+      "sturm_distinct_negative_roots": 6,
+      "strict_interlacing": true
+    }
+  },
+  "corollary_2": {
+    "2": {
+      "strictly_tp_trials": 5,
+      "boundary_tnn_trials": 5
+    },
+    "3": {
+      "strictly_tp_trials": 5,
+      "boundary_tnn_trials": 5
+    },
+    "4": {
+      "strictly_tp_trials": 5,
+      "boundary_tnn_trials": 5
+    },
+    "5": {
+      "strictly_tp_trials": 5,
+      "boundary_tnn_trials": 5
+    },
+    "6": {
+      "strictly_tp_trials": 2,
+      "boundary_tnn_trials": 2
+    }
+  },
+  "proposition_1": {
+    "n4_negative_monomial": {
+      "expression": "3*c_1^2 - 8*c_0*c_2",
+      "monomial": "-8*a*c*d*f",
+      "total_terms": 22
+    },
+    "n3_non_lorentzian_witness": {
+      "matrix": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "all_minors_nonnegative": true,
+      "hessian_df_dx0": [
+        [
+          6,
+          6,
+          10,
+          2
+        ],
+        [
+          6,
+          0,
+          5,
+          3
+        ],
+        [
+          10,
+          5,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "hessian_det": 136,
+      "hessian_signature": [
+        2,
+        2
+      ]
+    }
+  }
+}
